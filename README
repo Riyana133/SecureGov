@@ -1,0 +1,41 @@
+
+# SecureGov
+## Digital Security for Local Governance
+
+### Project Overview
+SecureGov is a web-based platform designed to improve communication between citizens and local government authorities.
+
+It allows citizens to report local problems, submit suggestions and track complaint status securely.
+
+### Objectives
+- Improve communication between citizens and authorities.
+- Provide a digital complaint registration system.
+- Protect citizens' personal information.
+- Make complaint tracking easier.
+- Encourage community participation.
+
+### Main Features
+1. Citizen Registration and Login
+2. Complaint Submission
+3. Community Suggestions
+4. Complaint Status Tracking
+5. Admin Dashboard
+6. Secure Authentication
+7. Data Privacy and Protection
+
+### Technologies Used
+- Java
+- Spring Boot
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+### Project Type
+Full Stack Web Development
+
+### Project Status
+Currently Under Development.
+
+### Developed For
+College Community Project
